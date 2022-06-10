@@ -13,3 +13,7 @@
 * Data Security
 * User Authentication
 * User Permissions
+
+Note: Before you begin the challenges, please review [Security Specialist: Trailhead Challenge Help](https://trailhead.salesforce.com/help?article=Security-Specialist-Superbadge-Trailhead-Challenge-Help).
+
+Note: Review [Superbadge Challenge Help](https://trailhead.salesforce.com/help?article=Superbadge-Challenge-Help) for information about the Salesforce Certification Program information and Superbadge Code of Conduct.
