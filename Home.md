@@ -13,4 +13,3 @@
 * Data Security
 * User Authentication
 * User Permissions
-* Note
